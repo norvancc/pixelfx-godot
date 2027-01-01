@@ -24,7 +24,7 @@ jobs:
         run: |
           python3 tools/pixelfx/check_site.py
           node --check docs/site/app.js
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
           path: docs/site
